@@ -57,6 +57,7 @@ High-throughput virtual screening of structurally complex marine natural product
 ├── environment.yml         # Reproducible Conda environment
 ├── LICENSE                 # MIT License
 └── README.md               # Repository documentation
+```
 
 ---
 
