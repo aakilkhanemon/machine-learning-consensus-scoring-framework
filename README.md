@@ -57,3 +57,18 @@ High-throughput virtual screening of structurally complex marine natural product
 ├── environment.yml         # Reproducible Conda environment
 ├── LICENSE                 # MIT License
 └── README.md               # Repository documentation
+
+---
+
+## Citation
+
+If you use this consensus scoring framework in your research, please cite:
+
+```bibtex
+@software{emon2026consensus,
+  author       = {Emon, Mohammed and Papakonstantinou, Eleni and Vlachakis, Dimitrios},
+  title        = {{Consensus-Driven Multi-Tiered Machine Learning Framework for Marine Natural Product Lead Discovery Across Dual-Family Viral Ensembles}},
+  year         = {2026},
+  version      = {1.0.0},
+  url          = {[https://github.com/aakilkhanemon/machine-learning-consensus-scoring-framework](https://github.com/aakilkhanemon/machine-learning-consensus-scoring-framework)}
+}
