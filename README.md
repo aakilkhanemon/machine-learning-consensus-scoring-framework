@@ -48,13 +48,13 @@ High-throughput virtual screening of structurally complex marine natural product
 │   ├── __init__.py
 │   ├── normalizer.py       # Directional sign inversion and Min-Max scaling
 │   ├── consensus_engine.py # UCM/SCM scoring, tie-breaking and sensitivity audit
-│   └── visualizer.py       # 600 DPI publication figures (Pareto and sensitivity plots)
+│   └── visualizer.py       # Pareto and sensitivity plots
 ├── results/
-│   ├── figures/            # Exported 600 DPI PNG/TIFF figures
-│   └── tables/             # Exported ranked lead tables (Table 1 and Table S2)
+│   ├── figures/            # Exported tiff figures
+│   └── tables/             # Exported ranked lead tables
 ├── CITATION.cff            # Academic citation metadata
 ├── environment.yml         # Reproducible Conda environment
-├── LICENSE                 # MIT License
+├── LICENSE                 # Strict License
 └── README.md               # Repository documentation
 ```
 
