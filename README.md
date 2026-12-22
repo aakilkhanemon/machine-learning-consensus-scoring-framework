@@ -42,3 +42,43 @@ git clone [https://github.com/aakilkhanemon/machine-learning-consensus-scoring-f
 cd machine-learning-consensus-scoring-framework
 conda env create -f environment.yml && conda activate consensus-scoring
 python -m src.consensus_engine --input data/raw/sample_metrics.csv --output results/tables/ranked_leads.csv
+
+---
+
+## Directory Layout
+
+```text
+├── assets/                 # Workflow and consensus architecture diagrams
+├── data/
+│   ├── raw/                # Input multi-track screening matrices (CSV)
+│   └── processed/          # Normalized and ranked consensus lead tables
+├── notebooks/
+│   └── consensus_lead_scoring_colab.ipynb  # Interactive Google Colab notebook
+├── src/
+│   ├── __init__.py
+│   ├── normalizer.py       # Directional sign inversion and Min-Max scaling
+│   ├── consensus_engine.py # UCM/SCM scoring, tie-breaking and sensitivity audit
+│   └── visualizer.py       # Pareto and sensitivity plots
+├── results/
+│   ├── figures/            # Exported tiff figures
+│   └── tables/             # Exported ranked lead tables
+├── CITATION.cff            # Academic citation metadata
+├── environment.yml         # Reproducible Conda environment
+├── LICENSE                 # Strict License
+└── README.md               # Repository documentation
+```
+
+---
+
+## Citation
+
+If you use this consensus scoring framework in your research, please cite:
+
+```bibtex
+@software{emon2026consensus,
+  author       = {Emon, Mohammed and Papakonstantinou, Eleni and Vlachakis, Dimitrios},
+  title        = {{Consensus-Driven Multi-Tiered Machine Learning Framework for Marine Natural Product Lead Discovery Across Dual-Family Viral Ensembles}},
+  year         = {2026},
+  version      = {1.0.0},
+  url          = {[https://github.com/aakilkhanemon/machine-learning-consensus-scoring-framework](https://github.com/aakilkhanemon/machine-learning-consensus-scoring-framework)}
+}"
