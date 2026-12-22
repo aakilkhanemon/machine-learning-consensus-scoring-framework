@@ -4,7 +4,7 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aakilkhanemon/machine-learning-consensus-scoring-framework/blob/main/notebooks/consensus_lead_scoring_colab.ipynb)
 
 <p align="center">
-  <img src="assests/Workflow_Architecture.png" alt="Consensus Machine Learning Scoring Architecture" width="850">
+  <img src="assets/Workflow_Architecture.png" alt="Consensus Machine Learning Scoring Architecture" width="850">
 </p>
 
 Official implementation of the multi-criteria machine learning consensus scoring and lead prioritization architecture from:  
