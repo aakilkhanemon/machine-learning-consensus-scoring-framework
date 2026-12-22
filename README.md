@@ -37,11 +37,37 @@ High-throughput virtual screening of structurally complex marine natural product
 
 ## Quickstart
 
+### 1. Install dependencies
+
 ```bash
-git clone [https://github.com/aakilkhanemon/machine-learning-consensus-scoring-framework.git](https://github.com/aakilkhanemon/machine-learning-consensus-scoring-framework.git)
-cd machine-learning-consensus-scoring-framework
-conda env create -f environment.yml && conda activate consensus-scoring
+conda env create -f environment.yml
+conda activate consensus-scoring
+```
+
+### 2. Prepare screening data
+
+```bash
+ls data/raw/
+```
+
+Place your multi-track screening CSV matrices (e.g., `data/raw/sample_metrics.csv`) under `data/raw/` before scoring.
+
+### 3. Configure & run consensus scoring
+
+Edit `data/raw/sample_metrics.csv` (or pass your own CSV path) — set `Receptor_ID` and adjust consensus weights (`--w-struct`, `--w-admet`, `--perturb`, `--iter`) as needed:
+
+```bash
 python -m src.consensus_engine --input data/raw/sample_metrics.csv --output results/tables/ranked_leads.csv
+```
+
+### 4. Run notebooks or visualizer
+
+```bash
+cd notebooks
+jupyter lab
+```
+
+Open `consensus_lead_scoring_colab.ipynb` to inspect the walkthrough, or export plots via `python -m src.visualizer --dpi 600 --format png`.
 
 ---
 
