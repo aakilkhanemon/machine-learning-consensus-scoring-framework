@@ -52,7 +52,7 @@ ls data/raw/
 
 Place your multi-track screening CSV matrices (e.g., `data/raw/sample_metrics.csv`) under `data/raw/` before scoring.
 
-### 3. Configure & run consensus scoring
+### 3. Configure and run consensus scoring
 
 Edit `data/raw/sample_metrics.csv` (or pass your own CSV path) — set `Receptor_ID` and adjust consensus weights (`--w-struct`, `--w-admet`, `--perturb`, `--iter`) as needed:
 
